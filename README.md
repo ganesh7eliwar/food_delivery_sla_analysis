@@ -45,7 +45,7 @@ Raw transactional data (`100,002` rows, `23` columns) was normalized into a clea
 ---
 
 ## Dashboard Preview
-![Food Delivery Operations & SLA Analysis Dashboard](visuals/final_report_view.png)
+![food_delivery_sla_analysis](visuals/final_repot_view.png)
 
 ---
 
